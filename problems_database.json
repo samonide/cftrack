@@ -1,0 +1,8124 @@
+{
+  "A": [
+    {
+      "name": "Vanya and Fence",
+      "code": "CF677-D2-A",
+      "contestId": "677",
+      "index": "A",
+      "category": "Video",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Anton and Danik",
+      "code": "CF734-D2-A",
+      "contestId": "734",
+      "index": "A",
+      "category": "Video",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Bear and Big Brother",
+      "code": "CF791-D2-A",
+      "contestId": "791",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Team",
+      "code": "CF231-D2-A",
+      "contestId": "231",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Beautiful Matrix",
+      "code": "CF263-D2-A",
+      "contestId": "263",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Gravity Flip",
+      "code": "CF405-D2-A",
+      "contestId": "405",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Petya and Strings",
+      "code": "CF112-D2-A",
+      "contestId": "112",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Boy or Girl",
+      "code": "CF236-D2-A",
+      "contestId": "236",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Word",
+      "code": "CF59-D2-A",
+      "contestId": "59",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Magnets",
+      "code": "CF344-D2-A",
+      "contestId": "344",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Sereja and Dima",
+      "code": "CF381-D2-A",
+      "contestId": "381",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Stones on the Table",
+      "code": "CF266-D2-A",
+      "contestId": "266",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Police Recruits",
+      "code": "CF427-D2-A",
+      "contestId": "427",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Black Square",
+      "code": "CF431-D2-A",
+      "contestId": "431",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Night at the Museum",
+      "code": "CF731-D2-A",
+      "contestId": "731",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Games",
+      "code": "CF268-D2-A",
+      "contestId": "268",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Buy a Shovel",
+      "code": "CF732-D2-A",
+      "contestId": "732",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Is your horseshoe on the other hoof?",
+      "code": "CF228-D2-A",
+      "contestId": "228",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Colorful Stones (Simplified Edition)",
+      "code": "CF265-D2-A",
+      "contestId": "265",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Die Roll",
+      "code": "CF9-D2-A",
+      "contestId": "9",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Shaass and Oskols",
+      "code": "CF294-D2-A",
+      "contestId": "294",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Juicer",
+      "code": "CF709-D2-A",
+      "contestId": "709",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Carrot Cakes",
+      "code": "CF799-D2-A",
+      "contestId": "799",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Anton and Letters",
+      "code": "CF443-D2-A",
+      "contestId": "443",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Way Too Long Words",
+      "code": "CF71-D2-A",
+      "contestId": "71",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "strings"
+      ]
+    },
+    {
+      "name": "Free Ice Cream",
+      "code": "CF686-D2-A",
+      "contestId": "686",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Helpful Maths",
+      "code": "CF339-D2-A",
+      "contestId": "339",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings",
+        "strings"
+      ]
+    },
+    {
+      "name": "Team Olympiad",
+      "code": "CF490-D2-A",
+      "contestId": "490",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "New Password",
+      "code": "CF770-D2-A",
+      "contestId": "770",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "*special",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Presents",
+      "code": "CF136-D2-A",
+      "contestId": "136",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Lineland Mail",
+      "code": "CF567-D2-A",
+      "contestId": "567",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Mahmoud and Longest Uncommon Subsequence",
+      "code": "CF766-D2-A",
+      "contestId": "766",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "strings"
+      ]
+    },
+    {
+      "name": "Snacktower",
+      "code": "CF767-D2-A",
+      "contestId": "767",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Oath of the Night's Watch",
+      "code": "CF768-D2-A",
+      "contestId": "768",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Pangram",
+      "code": "CF520-D2-A",
+      "contestId": "520",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Twins",
+      "code": "CF160-D2-A",
+      "contestId": "160",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Keyboard",
+      "code": "CF474-D2-A",
+      "contestId": "474",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Forming Teams",
+      "code": "CF216-D2-B",
+      "contestId": "216",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Even Odds",
+      "code": "CF318-D2-A",
+      "contestId": "318",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "I Wanna Be the Guy",
+      "code": "CF469-D2-A",
+      "contestId": "469",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Is it rated?",
+      "code": "CF807-D2-A",
+      "contestId": "807",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Olesya and Rodion",
+      "code": "CF584-D2-A",
+      "contestId": "584",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Football",
+      "code": "CF43-D2-A",
+      "contestId": "43",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "strings"
+      ]
+    },
+    {
+      "name": "Brain's Photos",
+      "code": "CF707-D2-A",
+      "contestId": "707",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Dubstep",
+      "code": "CF208-D2-A",
+      "contestId": "208",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "strings"
+      ]
+    },
+    {
+      "name": "Valera and X",
+      "code": "CF404-D2-A",
+      "contestId": "404",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Arpa\u2019s hard exam and Mehrdad\u2019s naive cheat",
+      "code": "CF742-D2-A",
+      "contestId": "742",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Calculating Function",
+      "code": "CF486-D2-A",
+      "contestId": "486",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Anton and Polyhedrons",
+      "code": "CF785-D2-A",
+      "contestId": "785",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Panoramix's Prediction",
+      "code": "CF80-D2-A",
+      "contestId": "80",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Counterexample",
+      "code": "CF483-D2-A",
+      "contestId": "483",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Wasted Time",
+      "code": "CF127-D2-A",
+      "contestId": "127",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "name": "Fancy Fence",
+      "code": "CF270-D2-A",
+      "contestId": "270",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Pouring Rain",
+      "code": "CF667-D2-A",
+      "contestId": "667",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "Good Number",
+      "code": "CF365-D2-A",
+      "contestId": "365",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Dice Tower",
+      "code": "CF225-D2-A",
+      "contestId": "225",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Alyona and Numbers",
+      "code": "CF682-D2-A",
+      "contestId": "682",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Mountain Scenery",
+      "code": "CF218-D2-A",
+      "contestId": "218",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Help Vasilisa the Wise 2",
+      "code": "CF143-D2-A",
+      "contestId": "143",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "Chewba\u0441ca and Number",
+      "code": "CF514-D2-A",
+      "contestId": "514",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Ksenia and Pan Scales",
+      "code": "CF382-D2-A",
+      "contestId": "382",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Launch of Collider",
+      "code": "CF699-D2-A",
+      "contestId": "699",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Polo the Penguin and Segments",
+      "code": "CF289-D2-A",
+      "contestId": "289",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "IQ Test",
+      "code": "CF287-D2-A",
+      "contestId": "287",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Yaroslav and Permutations",
+      "code": "CF296-D2-A",
+      "contestId": "296",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Snow Footprints",
+      "code": "CF298-D2-A",
+      "contestId": "298",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Raising Bacteria",
+      "code": "CF579-D2-A",
+      "contestId": "579",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks"
+      ]
+    },
+    {
+      "name": "BowWow and the Timetable",
+      "code": "CF1204-D2-A",
+      "contestId": "1204",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Pipeline",
+      "code": "CF287-D2-B",
+      "contestId": "287",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "math"
+      ]
+    },
+    {
+      "name": "Burning Midnight Oil",
+      "code": "CF165-D2-B",
+      "contestId": "165",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Word Capitalization",
+      "code": "CF281-D2-A",
+      "contestId": "281",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Young Physicist",
+      "code": "CF69-D2-A",
+      "contestId": "69",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Bit++",
+      "code": "CF282-D2-A",
+      "contestId": "282",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Case of the Zeros and Ones",
+      "code": "CF556-D2-A",
+      "contestId": "556",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Translation",
+      "code": "CF41-D2-A",
+      "contestId": "41",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "String Task",
+      "code": "CF118-D2-A",
+      "contestId": "118",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Laptops",
+      "code": "CF456-D2-A",
+      "contestId": "456",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "sortings"
+      ]
+    },
+    {
+      "name": "Left-handers, Right-handers and Ambidexters",
+      "code": "CF950-D2-A",
+      "contestId": "950",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "George and Accommodation",
+      "code": "CF467-D2-A",
+      "contestId": "467",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vitaliy and Pie",
+      "code": "CF525-D2-A",
+      "contestId": "525",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "hashing",
+        "strings"
+      ]
+    },
+    {
+      "name": "Vasya the Hipster",
+      "code": "CF581-D2-A",
+      "contestId": "581",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Fox And Snake",
+      "code": "CF510-D2-A",
+      "contestId": "510",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "The New Year: Meeting Friends",
+      "code": "CF723-D2-A",
+      "contestId": "723",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Elephant",
+      "code": "CF617-D2-A",
+      "contestId": "617",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Greg's Workout",
+      "code": "CF255-D2-A",
+      "contestId": "255",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Ultra-Fast Mathematician",
+      "code": "CF61-D2-A",
+      "contestId": "61",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Little Pony and Crystal Mine",
+      "code": "CF454-D2-A",
+      "contestId": "454",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "One-dimensional Japanese Crossword",
+      "code": "CF721-D2-A",
+      "contestId": "721",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Soldier and Bananas",
+      "code": "CF546-D2-A",
+      "contestId": "546",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Bus to Udayland",
+      "code": "CF711-D2-A",
+      "contestId": "711",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cookies",
+      "code": "CF129-D2-A",
+      "contestId": "129",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Second Order Statistics",
+      "code": "CF22-D2-A",
+      "contestId": "22",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Nearly Lucky Number",
+      "code": "CF110-D2-A",
+      "contestId": "110",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Playing with Dice",
+      "code": "CF378-D2-A",
+      "contestId": "378",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "A Good Contest",
+      "code": "CF681-D2-A",
+      "contestId": "681",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Beautiful Year",
+      "code": "CF271-D2-A",
+      "contestId": "271",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Far Relative\u2019s Birthday Cake",
+      "code": "CF629-D2-A",
+      "contestId": "629",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Mashmokh and Lights",
+      "code": "CF415-D2-A",
+      "contestId": "415",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Triangular numbers",
+      "code": "CF47-D2-A",
+      "contestId": "47",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "Roma and Lucky Numbers",
+      "code": "CF262-D2-A",
+      "contestId": "262",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Toy Army",
+      "code": "CF84-D2-A",
+      "contestId": "84",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Levko and Table",
+      "code": "CF361-D2-A",
+      "contestId": "361",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cards",
+      "code": "CF701-D2-A",
+      "contestId": "701",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Wizards' Duel",
+      "code": "CF591-D2-A",
+      "contestId": "591",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Combination Lock",
+      "code": "CF540-D2-A",
+      "contestId": "540",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Summer Camp",
+      "code": "CF672-D2-A",
+      "contestId": "672",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Soft Drinking",
+      "code": "CF151-D2-A",
+      "contestId": "151",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Coder",
+      "code": "CF384-D2-A",
+      "contestId": "384",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "GukiZ and Contest",
+      "code": "CF551-D2-A",
+      "contestId": "551",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Circle Line",
+      "code": "CF278-D2-A",
+      "contestId": "278",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Patrick and Shopping",
+      "code": "CF599-D2-A",
+      "contestId": "599",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Choosing Teams",
+      "code": "CF432-D2-A",
+      "contestId": "432",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Vanya and Cubes",
+      "code": "CF492-D2-A",
+      "contestId": "492",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Insomnia cure",
+      "code": "CF148-D2-A",
+      "contestId": "148",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Cakeminator",
+      "code": "CF330-D2-A",
+      "contestId": "330",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Flag",
+      "code": "CF16-D2-A",
+      "contestId": "16",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cupboards",
+      "code": "CF248-D2-A",
+      "contestId": "248",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Soroban",
+      "code": "CF363-D2-A",
+      "contestId": "363",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Amusing Joke",
+      "code": "CF141-D2-A",
+      "contestId": "141",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings",
+        "strings"
+      ]
+    },
+    {
+      "name": "Lights Out",
+      "code": "CF275-D2-A",
+      "contestId": "275",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Lunch Rush",
+      "code": "CF276-D2-A",
+      "contestId": "276",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Duff and Meat",
+      "code": "CF588-D2-A",
+      "contestId": "588",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Vanya and Cards",
+      "code": "CF401-D2-A",
+      "contestId": "401",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Squats",
+      "code": "CF424-D2-A",
+      "contestId": "424",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Arrival of the General",
+      "code": "CF144-D2-A",
+      "contestId": "144",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Sinking Ship",
+      "code": "CF63-D2-A",
+      "contestId": "63",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings",
+        "strings"
+      ]
+    },
+    {
+      "name": "LLPS",
+      "code": "CF202-D2-A",
+      "contestId": "202",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "brute force",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Candy Bags",
+      "code": "CF334-D2-A",
+      "contestId": "334",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Game With Sticks",
+      "code": "CF451-D2-A",
+      "contestId": "451",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vasya and Socks",
+      "code": "CF460-D2-A",
+      "contestId": "460",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Dima and Friends",
+      "code": "CF272-D2-A",
+      "contestId": "272",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Nicholas and Permutation",
+      "code": "CF676-D2-A",
+      "contestId": "676",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Toy Cars",
+      "code": "CF545-D2-A",
+      "contestId": "545",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "DZY Loves Hash",
+      "code": "CF447-D2-A",
+      "contestId": "447",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "HQ9+",
+      "code": "CF133-D2-A",
+      "contestId": "133",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Holidays",
+      "code": "CF670-D2-A",
+      "contestId": "670",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Dividing Orange",
+      "code": "CF244-D2-A",
+      "contestId": "244",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Haiku",
+      "code": "CF78-D2-A",
+      "contestId": "78",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "System of Equations",
+      "code": "CF214-D2-A",
+      "contestId": "214",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "IQ test",
+      "code": "CF25-D2-A",
+      "contestId": "25",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Contest",
+      "code": "CF501-D2-A",
+      "contestId": "501",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Restoring Password",
+      "code": "CF94-D2-A",
+      "contestId": "94",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Valera and Plates",
+      "code": "CF369-D2-A",
+      "contestId": "369",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Minimum Difficulty",
+      "code": "CF496-D2-A",
+      "contestId": "496",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Little Elephant and Function",
+      "code": "CF221-D2-A",
+      "contestId": "221",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Collecting Beats is Fun",
+      "code": "CF373-D2-A",
+      "contestId": "373",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Letter",
+      "code": "CF14-D2-A",
+      "contestId": "14",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Kefa and First Steps",
+      "code": "CF580-D2-A",
+      "contestId": "580",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Ilya and Bank Account",
+      "code": "CF313-D2-A",
+      "contestId": "313",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Uncowed Forces",
+      "code": "CF604-D2-A",
+      "contestId": "604",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Reconnaissance 2",
+      "code": "CF34-D2-A",
+      "contestId": "34",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Lucky Ticket",
+      "code": "CF146-D2-A",
+      "contestId": "146",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Chat room",
+      "code": "CF58-D2-A",
+      "contestId": "58",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "name": "George and Sleep",
+      "code": "CF387-D2-A",
+      "contestId": "387",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Ostap and Grasshopper",
+      "code": "CF735-D2-A",
+      "contestId": "735",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "The number of positions",
+      "code": "CF124-D2-A",
+      "contestId": "124",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Table",
+      "code": "CF359-D2-A",
+      "contestId": "359",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Tavas and Nafas",
+      "code": "CF535-D2-A",
+      "contestId": "535",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Watermelon",
+      "code": "CF4-D2-A",
+      "contestId": "4",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "Let's Watch Football",
+      "code": "CF195-D2-A",
+      "contestId": "195",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "Initial Bet",
+      "code": "CF478-D2-A",
+      "contestId": "478",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Saitama Destroys Hotel",
+      "code": "CF608-D2-A",
+      "contestId": "608",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Queue on Bus Stop",
+      "code": "CF435-D2-A",
+      "contestId": "435",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Bicycle Chain",
+      "code": "CF215-D2-A",
+      "contestId": "215",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Little Elephant and Rozdil",
+      "code": "CF205-D2-A",
+      "contestId": "205",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Amr and Music",
+      "code": "CF507-D2-A",
+      "contestId": "507",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Marks",
+      "code": "CF152-D2-A",
+      "contestId": "152",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Postcards and photos",
+      "code": "CF137-D2-A",
+      "contestId": "137",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Business trip",
+      "code": "CF149-D2-A",
+      "contestId": "149",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Drazil and Date",
+      "code": "CF515-D2-A",
+      "contestId": "515",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Multiplication Table",
+      "code": "CF577-D2-A",
+      "contestId": "577",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Exam",
+      "code": "CF534-D2-A",
+      "contestId": "534",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Alena's Schedule",
+      "code": "CF586-D2-A",
+      "contestId": "586",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Interview",
+      "code": "CF631-D2-A",
+      "contestId": "631",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Lucky Division",
+      "code": "CF122-D2-A",
+      "contestId": "122",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Appleman and Easy Task",
+      "code": "CF462-D2-A",
+      "contestId": "462",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vasya and Digital Root",
+      "code": "CF355-D2-A",
+      "contestId": "355",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Parallelepiped",
+      "code": "CF224-D2-A",
+      "contestId": "224",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "Group of Students",
+      "code": "CF357-D2-A",
+      "contestId": "357",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Joysticks",
+      "code": "CF651-D2-A",
+      "contestId": "651",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Array",
+      "code": "CF300-D2-A",
+      "contestId": "300",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Round House",
+      "code": "CF659-D2-A",
+      "contestId": "659",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Lala Land and Apple Trees",
+      "code": "CF558-D2-A",
+      "contestId": "558",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Autocomplete",
+      "code": "CF53-D2-A",
+      "contestId": "53",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Digital Counter",
+      "code": "CF495-D2-A",
+      "contestId": "495",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Life Without Zeros",
+      "code": "CF75-D2-A",
+      "contestId": "75",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    }
+  ],
+  "B": [
+    {
+      "name": "Petya and Countryside",
+      "code": "CF66-D2-B",
+      "contestId": "66",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Bear and Finding Criminals",
+      "code": "CF680-D2-B",
+      "contestId": "680",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Burglar and Matches",
+      "code": "CF16-D2-B",
+      "contestId": "16",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Caisa and Pylons",
+      "code": "CF463-D2-B",
+      "contestId": "463",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Sum of Digits",
+      "code": "CF102-D2-B",
+      "contestId": "102",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Coins",
+      "code": "CF47-D2-B",
+      "contestId": "47",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Effective Approach",
+      "code": "CF227-D2-B",
+      "contestId": "227",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Easter Eggs",
+      "code": "CF78-D2-B",
+      "contestId": "78",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Decoding",
+      "code": "CF746-D2-B",
+      "contestId": "746",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Vanya and Lanterns",
+      "code": "CF492-D2-B",
+      "contestId": "492",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Kuriyama Mirai's Stones",
+      "code": "CF433-D2-B",
+      "contestId": "433",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Fence",
+      "code": "CF363-D2-B",
+      "contestId": "363",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp"
+      ]
+    },
+    {
+      "name": "President's Office",
+      "code": "CF6-D2-B",
+      "contestId": "6",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Lovely Palindromes",
+      "code": "CF688-D2-B",
+      "contestId": "688",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "name": "Sort the Array",
+      "code": "CF451-D2-B",
+      "contestId": "451",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Summer sell-off",
+      "code": "CF810-D2-B",
+      "contestId": "810",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Keyboard",
+      "code": "CF88-D2-B",
+      "contestId": "88",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Mahmoud and a Triangle",
+      "code": "CF766-D2-B",
+      "contestId": "766",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "geometry",
+        "greedy",
+        "math",
+        "number theory",
+        "sortings"
+      ]
+    },
+    {
+      "name": "King's Path",
+      "code": "CF242-D2-C",
+      "contestId": "242",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "hashing",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Students and Shoelaces",
+      "code": "CF129-D2-B",
+      "contestId": "129",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "graphs",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Dreamoon and WiFi",
+      "code": "CF476-D2-B",
+      "contestId": "476",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "dp",
+        "math",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Chat Online",
+      "code": "CF469-D2-B",
+      "contestId": "469",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Olympic Medal",
+      "code": "CF215-D2-B",
+      "contestId": "215",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Filya and Homework",
+      "code": "CF714-D2-B",
+      "contestId": "714",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Inna and New Matrix of Candies",
+      "code": "CF400-D2-B",
+      "contestId": "400",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "schedules"
+      ]
+    },
+    {
+      "name": "Steps",
+      "code": "CF152-D2-B",
+      "contestId": "152",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Growing Mushrooms",
+      "code": "CF186-D2-B",
+      "contestId": "186",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Escape",
+      "code": "CF148-D2-B",
+      "contestId": "148",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Vacations",
+      "code": "CF699-D2-C",
+      "contestId": "699",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp"
+      ]
+    },
+    {
+      "name": "Woodcutters",
+      "code": "CF545-D2-C",
+      "contestId": "545",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Barcode",
+      "code": "CF225-D2-C",
+      "contestId": "225",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "matrices"
+      ]
+    },
+    {
+      "name": "Roma and Changing Signs",
+      "code": "CF262-D2-B",
+      "contestId": "262",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Bear and Strings",
+      "code": "CF385-D2-B",
+      "contestId": "385",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "name": "I.O.U.",
+      "code": "CF376-D2-B",
+      "contestId": "376",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Jeff and Periods",
+      "code": "CF352-D2-B",
+      "contestId": "352",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Meeting",
+      "code": "CF144-D2-B",
+      "contestId": "144",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Chocolate",
+      "code": "CF617-D2-B",
+      "contestId": "617",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "name": "Easy Number Challenge",
+      "code": "CF236-D2-B",
+      "contestId": "236",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Han Solo and Lazer Gun",
+      "code": "CF514-D2-B",
+      "contestId": "514",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "geometry",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Physics Practical",
+      "code": "CF253-D2-B",
+      "contestId": "253",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Two Buttons",
+      "code": "CF520-D2-B",
+      "contestId": "520",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "implementation",
+        "math",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Mr. Kitayuta's Colorful Graph",
+      "code": "CF505-D2-B",
+      "contestId": "505",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "name": "DZY Loves Chemistry",
+      "code": "CF445-D2-B",
+      "contestId": "445",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Kolya and Tanya",
+      "code": "CF584-D2-B",
+      "contestId": "584",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "name": "Suffix Structures",
+      "code": "CF448-D2-B",
+      "contestId": "448",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Complete the Word",
+      "code": "CF716-D2-B",
+      "contestId": "716",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Sea and Islands",
+      "code": "CF544-D2-B",
+      "contestId": "544",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Hopscotch",
+      "code": "CF141-D2-B",
+      "contestId": "141",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "Valera and Contest",
+      "code": "CF369-D2-B",
+      "contestId": "369",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Bear and Friendship Condition",
+      "code": "CF791-D2-B",
+      "contestId": "791",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Preparing Olympiad",
+      "code": "CF550-D2-B",
+      "contestId": "550",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "brute force"
+      ]
+    },
+    {
+      "name": "Mashmokh and Tokens",
+      "code": "CF415-D2-B",
+      "contestId": "415",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Approximating a Constant Range",
+      "code": "CF602-D2-B",
+      "contestId": "602",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Gena's Code",
+      "code": "CF614-D2-B",
+      "contestId": "614",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Fox And Two Dots",
+      "code": "CF510-D2-B",
+      "contestId": "510",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar"
+      ]
+    },
+    {
+      "name": "Routine Problem",
+      "code": "CF337-D2-B",
+      "contestId": "337",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Vasya and Wrestling",
+      "code": "CF493-D2-B",
+      "contestId": "493",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Hamming Distance Sum",
+      "code": "CF608-D2-B",
+      "contestId": "608",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "strings"
+      ]
+    },
+    {
+      "name": "Wet Shark and Bishops",
+      "code": "CF621-D2-B",
+      "contestId": "621",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Kefa and Company",
+      "code": "CF580-D2-B",
+      "contestId": "580",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Tavas and SaDDas",
+      "code": "CF535-D2-B",
+      "contestId": "535",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Painting Eggs",
+      "code": "CF282-D2-B",
+      "contestId": "282",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Pasha Maximizes",
+      "code": "CF435-D2-B",
+      "contestId": "435",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Little Girl and Game",
+      "code": "CF276-D2-B",
+      "contestId": "276",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "games",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Pasha and String",
+      "code": "CF525-D2-B",
+      "contestId": "525",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "name": "Booking System",
+      "code": "CF416-D2-C",
+      "contestId": "416",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vanya and Exams",
+      "code": "CF492-D2-C",
+      "contestId": "492",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Devu, the Dumb Guy",
+      "code": "CF439-D2-B",
+      "contestId": "439",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Find The Bone",
+      "code": "CF796-D2-B",
+      "contestId": "796",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Inbox (100500)",
+      "code": "CF465-D2-B",
+      "contestId": "465",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Different is Good",
+      "code": "CF672-D2-B",
+      "contestId": "672",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Permutation",
+      "code": "CF137-D2-B",
+      "contestId": "137",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Little Elephant and Magic Square",
+      "code": "CF259-D2-B",
+      "contestId": "259",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Airport",
+      "code": "CF218-D2-B",
+      "contestId": "218",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cormen --- The Best Friend Of a Man",
+      "code": "CF732-D2-B",
+      "contestId": "732",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Prison Transfer",
+      "code": "CF427-D2-B",
+      "contestId": "427",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "A and B and Compilation Errors",
+      "code": "CF519-D2-B",
+      "contestId": "519",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Letter",
+      "code": "CF43-D2-B",
+      "contestId": "43",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Game of Robots",
+      "code": "CF670-D2-B",
+      "contestId": "670",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "African Crossword",
+      "code": "CF90-D2-B",
+      "contestId": "90",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Cows and Poker Game",
+      "code": "CF284-D2-B",
+      "contestId": "284",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Find Marble",
+      "code": "CF285-D2-B",
+      "contestId": "285",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Interesting drink",
+      "code": "CF706-D2-B",
+      "contestId": "706",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Megacity",
+      "code": "CF424-D2-B",
+      "contestId": "424",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Beautiful Paintings",
+      "code": "CF651-D2-B",
+      "contestId": "651",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Ilya and Queries",
+      "code": "CF313-D2-B",
+      "contestId": "313",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Code Parsing",
+      "code": "CF255-D2-B",
+      "contestId": "255",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Hungry Sequence",
+      "code": "CF327-D2-B",
+      "contestId": "327",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Chloe and the sequence",
+      "code": "CF743-D2-B",
+      "contestId": "743",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Luxurious Houses",
+      "code": "CF581-D2-B",
+      "contestId": "581",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Settlers' Training",
+      "code": "CF63-D2-B",
+      "contestId": "63",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Far Relative\u2019s Problem",
+      "code": "CF629-D2-B",
+      "contestId": "629",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Wilbur and Array",
+      "code": "CF596-D2-B",
+      "contestId": "596",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Text Document Analysis",
+      "code": "CF723-D2-B",
+      "contestId": "723",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "expression parsing",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Shower Line",
+      "code": "CF431-D2-B",
+      "contestId": "431",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Misha and Changing Handles",
+      "code": "CF501-D2-B",
+      "contestId": "501",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "dsu",
+        "strings"
+      ]
+    },
+    {
+      "name": "Coat of Anticubism",
+      "code": "CF667-D2-B",
+      "contestId": "667",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "geometry"
+      ]
+    },
+    {
+      "name": "Ternary Logic",
+      "code": "CF136-D2-B",
+      "contestId": "136",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Counting Rhombi",
+      "code": "CF189-D2-B",
+      "contestId": "189",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "Pashmak and Flowers",
+      "code": "CF459-D2-B",
+      "contestId": "459",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "The Monster and the Squirrel",
+      "code": "CF592-D2-B",
+      "contestId": "592",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "The Fibonacci Segment",
+      "code": "CF365-D2-B",
+      "contestId": "365",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Spider Man",
+      "code": "CF705-D2-B",
+      "contestId": "705",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "games",
+        "math"
+      ]
+    },
+    {
+      "name": "Little Robber Girl's Zoo",
+      "code": "CF686-D2-B",
+      "contestId": "686",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Unary",
+      "code": "CF133-D2-B",
+      "contestId": "133",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Canvas Frames",
+      "code": "CF127-D2-B",
+      "contestId": "127",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Ohana Cleans Up",
+      "code": "CF554-D2-B",
+      "contestId": "554",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "name": "Garland",
+      "code": "CF408-D2-B",
+      "contestId": "408",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Petya and Staircases",
+      "code": "CF362-D2-B",
+      "contestId": "362",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Equidistant String",
+      "code": "CF545-D2-B",
+      "contestId": "545",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Vanya and Food Processor",
+      "code": "CF677-D2-B",
+      "contestId": "677",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Calendar",
+      "code": "CF304-D2-B",
+      "contestId": "304",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Amr and Pins",
+      "code": "CF507-D2-B",
+      "contestId": "507",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "Polo the Penguin and Matrix",
+      "code": "CF289-D2-B",
+      "contestId": "289",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp",
+        "implementation",
+        "sortings",
+        "ternary search"
+      ]
+    },
+    {
+      "name": "George and Round",
+      "code": "CF387-D2-B",
+      "contestId": "387",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Alyona and flowers",
+      "code": "CF740-D2-B",
+      "contestId": "740",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    {
+      "name": "Urbanization",
+      "code": "CF735-D2-B",
+      "contestId": "735",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "number theory",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Testing Pants for Sadness",
+      "code": "CF104-D2-B",
+      "contestId": "104",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Cells Not Under Attack",
+      "code": "CF701-D2-B",
+      "contestId": "701",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "name": "Vanya and Books",
+      "code": "CF552-D2-B",
+      "contestId": "552",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Worms",
+      "code": "CF474-D2-B",
+      "contestId": "474",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Fortune Telling",
+      "code": "CF59-D2-B",
+      "contestId": "59",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Walking in the Rain",
+      "code": "CF192-D2-B",
+      "contestId": "192",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Dima and To-do List",
+      "code": "CF366-D2-B",
+      "contestId": "366",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Sail",
+      "code": "CF298-D2-B",
+      "contestId": "298",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Fox and Cross",
+      "code": "CF389-D2-B",
+      "contestId": "389",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Rebranding",
+      "code": "CF591-D2-B",
+      "contestId": "591",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Increase and Decrease",
+      "code": "CF246-D2-B",
+      "contestId": "246",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Alyona and Mex",
+      "code": "CF682-D2-B",
+      "contestId": "682",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "sortings"
+      ]
+    },
+    {
+      "name": "Coins",
+      "code": "CF58-D2-B",
+      "contestId": "58",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Berland National Library",
+      "code": "CF567-D2-B",
+      "contestId": "567",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Art Union",
+      "code": "CF416-D2-B",
+      "contestId": "416",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "BerSU Ball",
+      "code": "CF489-D2-B",
+      "contestId": "489",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "graph matchings",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Random Teams",
+      "code": "CF478-D2-B",
+      "contestId": "478",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Friends",
+      "code": "CF94-D2-B",
+      "contestId": "94",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "War of the Corporations",
+      "code": "CF625-D2-B",
+      "contestId": "625",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "name": "Road Construction",
+      "code": "CF330-D2-B",
+      "contestId": "330",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Binary Number",
+      "code": "CF92-D2-B",
+      "contestId": "92",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Before an Exam",
+      "code": "CF4-D2-B",
+      "contestId": "4",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Running Student",
+      "code": "CF9-D2-B",
+      "contestId": "9",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "geometry",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Anton and currency you all know",
+      "code": "CF508-D2-B",
+      "contestId": "508",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "name": "Phone Numbers",
+      "code": "CF151-D2-B",
+      "contestId": "151",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    }
+  ],
+  "C1": [
+    {
+      "name": "Drazil and Factorial",
+      "code": "CF515-D2-C",
+      "contestId": "515",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Lucky Permutation Triple",
+      "code": "CF304-D2-C",
+      "contestId": "304",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    {
+      "name": "Soldier and Cards",
+      "code": "CF546-D2-C",
+      "contestId": "546",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "games"
+      ]
+    },
+    {
+      "name": "Watchmen",
+      "code": "CF651-D2-C",
+      "contestId": "651",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "geometry",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Fox Dividing Cheese",
+      "code": "CF371-D2-B",
+      "contestId": "371",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Duff in Love",
+      "code": "CF588-D2-B",
+      "contestId": "588",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Hamburgers",
+      "code": "CF371-D2-C",
+      "contestId": "371",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force"
+      ]
+    },
+    {
+      "name": "The Child and Set",
+      "code": "CF437-D2-B",
+      "contestId": "437",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Tanya and Postcard",
+      "code": "CF518-D2-B",
+      "contestId": "518",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Greg and Array",
+      "code": "CF296-D2-C",
+      "contestId": "296",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "The World is a Theatre",
+      "code": "CF131-D2-C",
+      "contestId": "131",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "math"
+      ]
+    },
+    {
+      "name": "Trains",
+      "code": "CF88-D2-C",
+      "contestId": "88",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Semifinals",
+      "code": "CF378-D2-B",
+      "contestId": "378",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Towers",
+      "code": "CF479-D2-B",
+      "contestId": "479",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Searching for Graph",
+      "code": "CF402-D2-C",
+      "contestId": "402",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Flying Saucer Segments",
+      "code": "CF227-D2-C",
+      "contestId": "227",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Vasya and Petya's Game",
+      "code": "CF577-D2-C",
+      "contestId": "577",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Round Table Knights",
+      "code": "CF71-D2-C",
+      "contestId": "71",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Kefa and Park",
+      "code": "CF580-D2-C",
+      "contestId": "580",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "name": "Knight Tournament",
+      "code": "CF357-D2-C",
+      "contestId": "357",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures"
+      ]
+    },
+    {
+      "name": "Special Offer! Super Price 999 Bourles!",
+      "code": "CF219-D2-B",
+      "contestId": "219",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Magic Formulas",
+      "code": "CF424-D2-C",
+      "contestId": "424",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Pythagorean Triples",
+      "code": "CF707-D2-C",
+      "contestId": "707",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Gerald's Hexagon",
+      "code": "CF560-D2-C",
+      "contestId": "560",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "name": "Points on Line",
+      "code": "CF252-D2-C",
+      "contestId": "252",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Find Maximum",
+      "code": "CF353-D2-C",
+      "contestId": "353",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Jzzhu and Sequences",
+      "code": "CF450-D2-B",
+      "contestId": "450",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Simple Game",
+      "code": "CF570-D2-B",
+      "contestId": "570",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "games",
+        "greedy",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Prime Matrix",
+      "code": "CF271-D2-B",
+      "contestId": "271",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Rational Resistance",
+      "code": "CF344-D2-C",
+      "contestId": "344",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "k-Multiple Free Set",
+      "code": "CF275-D2-C",
+      "contestId": "275",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Polycarpus' Dice",
+      "code": "CF534-D2-C",
+      "contestId": "534",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Print Check",
+      "code": "CF631-D2-B",
+      "contestId": "631",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Playing Cubes",
+      "code": "CF257-D2-B",
+      "contestId": "257",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "games",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "T-primes",
+      "code": "CF230-D2-B",
+      "contestId": "230",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Maze",
+      "code": "CF378-D2-C",
+      "contestId": "378",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar"
+      ]
+    },
+    {
+      "name": "Thor",
+      "code": "CF705-D2-C",
+      "contestId": "705",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Hard problem",
+      "code": "CF706-D2-C",
+      "contestId": "706",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "strings"
+      ]
+    },
+    {
+      "name": "Unusual Product",
+      "code": "CF405-D2-C",
+      "contestId": "405",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Palindrome Transformation",
+      "code": "CF486-D2-C",
+      "contestId": "486",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Removing Columns",
+      "code": "CF496-D2-C",
+      "contestId": "496",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Crazy Town",
+      "code": "CF499-D2-C",
+      "contestId": "499",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "Queue",
+      "code": "CF490-D2-B",
+      "contestId": "490",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dsu",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vika and Squares",
+      "code": "CF610-D2-B",
+      "contestId": "610",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cosmic Tables",
+      "code": "CF222-D2-B",
+      "contestId": "222",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Text Editor",
+      "code": "CF253-D2-C",
+      "contestId": "253",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Alternative Thinking",
+      "code": "CF604-D2-C",
+      "contestId": "604",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Tennis Championship",
+      "code": "CF735-D2-C",
+      "contestId": "735",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Guess Your Way Out!",
+      "code": "CF507-D2-C",
+      "contestId": "507",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "trees"
+      ]
+    },
+    {
+      "name": "Biathlon",
+      "code": "CF84-D2-C",
+      "contestId": "84",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Marina and Vasya",
+      "code": "CF584-D2-C",
+      "contestId": "584",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "name": "Divide by Three",
+      "code": "CF792-D2-C",
+      "contestId": "792",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Covered Path",
+      "code": "CF534-D2-B",
+      "contestId": "534",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Facetook Priority Wall",
+      "code": "CF75-D2-B",
+      "contestId": "75",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "expression parsing",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Treasure Hunt",
+      "code": "CF979-D2-B",
+      "contestId": "979",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Cut Ribbon",
+      "code": "CF189-D2-A",
+      "contestId": "189",
+      "index": "A",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp"
+      ]
+    },
+    {
+      "name": "Hacker, pack your bags!",
+      "code": "CF822-D2-C",
+      "contestId": "822",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "The Meaningless Game",
+      "code": "CF834-D2-C",
+      "contestId": "834",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Star sky",
+      "code": "CF835-D2-C",
+      "contestId": "835",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Diverse Permutation",
+      "code": "CF483-D2-C",
+      "contestId": "483",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Replacement",
+      "code": "CF136-D2-C",
+      "contestId": "136",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Homework",
+      "code": "CF102-D2-C",
+      "contestId": "102",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Little Elephant and Problem",
+      "code": "CF221-D2-C",
+      "contestId": "221",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "sortings"
+      ]
+    },
+    {
+      "name": "Developing Skills",
+      "code": "CF581-D2-C",
+      "contestId": "581",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Maxim and Discounts",
+      "code": "CF262-D2-C",
+      "contestId": "262",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Fox and Box Accumulation",
+      "code": "CF389-D2-C",
+      "contestId": "389",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Ice Skating",
+      "code": "CF218-D2-C",
+      "contestId": "218",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Valera and Tubes",
+      "code": "CF441-D2-C",
+      "contestId": "441",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Secret",
+      "code": "CF271-D2-C",
+      "contestId": "271",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "They Are Everywhere",
+      "code": "CF701-D2-C",
+      "contestId": "701",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "strings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Monitor",
+      "code": "CF16-D2-C",
+      "contestId": "16",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "number theory"
+      ]
+    },
+    {
+      "name": "System Administrator",
+      "code": "CF22-D2-C",
+      "contestId": "22",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs"
+      ]
+    },
+    {
+      "name": "Lucky Sum",
+      "code": "CF122-D2-C",
+      "contestId": "122",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "NP-Hard Problem",
+      "code": "CF688-D2-C",
+      "contestId": "688",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Vladik and fractions",
+      "code": "CF743-D2-C",
+      "contestId": "743",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Case of Matryoshkas",
+      "code": "CF556-D2-C",
+      "contestId": "556",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vanya and Label",
+      "code": "CF677-D2-C",
+      "contestId": "677",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Exams",
+      "code": "CF479-D2-C",
+      "contestId": "479",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Boredom",
+      "code": "CF456-D2-C",
+      "contestId": "456",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Learning Languages",
+      "code": "CF278-D2-C",
+      "contestId": "278",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dsu"
+      ]
+    },
+    {
+      "name": "Beautiful Sets of Points",
+      "code": "CF268-D2-C",
+      "contestId": "268",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Sagheer and Nubian Market",
+      "code": "CF812-D2-C",
+      "contestId": "812",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Purification",
+      "code": "CF330-D2-C",
+      "contestId": "330",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "matrices"
+      ]
+    },
+    {
+      "name": "Division into Teams",
+      "code": "CF149-D2-C",
+      "contestId": "149",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Disposition",
+      "code": "CF49-D2-C",
+      "contestId": "49",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "name": "Mashmokh and Numbers",
+      "code": "CF415-D2-C",
+      "contestId": "415",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Statues",
+      "code": "CF129-D2-C",
+      "contestId": "129",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Inna and Huge Candy Matrix",
+      "code": "CF400-D2-C",
+      "contestId": "400",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Anagram Search",
+      "code": "CF144-D2-C",
+      "contestId": "144",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Ilya and Sticks",
+      "code": "CF525-D2-C",
+      "contestId": "525",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Day at the Beach",
+      "code": "CF599-D2-C",
+      "contestId": "599",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "sortings"
+      ]
+    },
+    {
+      "name": "Appleman and Toastman",
+      "code": "CF462-D2-C",
+      "contestId": "462",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Anya and Smartphone",
+      "code": "CF518-D2-C",
+      "contestId": "518",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Little Girl and Maximum Sum",
+      "code": "CF276-D2-C",
+      "contestId": "276",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Sereja and Algorithm",
+      "code": "CF368-D2-C",
+      "contestId": "368",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "The Child and Toy",
+      "code": "CF437-D2-C",
+      "contestId": "437",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Perfect Pair",
+      "code": "CF318-D2-C",
+      "contestId": "318",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Another Problem on Strings",
+      "code": "CF165-D2-C",
+      "contestId": "165",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dp",
+        "math",
+        "strings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Socks",
+      "code": "CF731-D2-C",
+      "contestId": "731",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Valera and Elections",
+      "code": "CF369-D2-C",
+      "contestId": "369",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ]
+    }
+  ],
+  "C2": [
+    {
+      "name": "Win or Freeze",
+      "code": "CF151-D2-C",
+      "contestId": "151",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "games",
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Modified GCD",
+      "code": "CF75-D2-C",
+      "contestId": "75",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Alyona and mex",
+      "code": "CF740-D2-C",
+      "contestId": "740",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    {
+      "name": "Hamburgers",
+      "code": "CF371-D2-C",
+      "contestId": "371",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force"
+      ]
+    },
+    {
+      "name": "Wet Shark and Flowers",
+      "code": "CF621-D2-C",
+      "contestId": "621",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "math",
+        "number theory",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Predict Outcome of the Game",
+      "code": "CF451-D2-C",
+      "contestId": "451",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Balls and Boxes",
+      "code": "CF260-D2-C",
+      "contestId": "260",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Alice and Bob",
+      "code": "CF347-D2-C",
+      "contestId": "347",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "games",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Mahmoud and Ehab and the wrong algorithm",
+      "code": "CF959-D2-C",
+      "contestId": "959",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "trees"
+      ]
+    },
+    {
+      "name": "Almost Equal",
+      "code": "CF1206-D2-C",
+      "contestId": "1206",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "name": "Balls Game",
+      "code": "CF430-D2-B",
+      "contestId": "430",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Magical Array",
+      "code": "CF84-D2-B",
+      "contestId": "84",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Karen and Coffee",
+      "code": "CF816-D2-B",
+      "contestId": "816",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Bulls and Cows",
+      "code": "CF63-D2-C",
+      "contestId": "63",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Xor-tree",
+      "code": "CF430-D2-C",
+      "contestId": "430",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dfs and similar",
+        "trees"
+      ]
+    },
+    {
+      "name": "Median Smoothing",
+      "code": "CF591-D2-C",
+      "contestId": "591",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Coloring Trees",
+      "code": "CF711-D2-C",
+      "contestId": "711",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Clear Symmetry",
+      "code": "CF202-D2-C",
+      "contestId": "202",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "math"
+      ]
+    },
+    {
+      "name": "Sereja and Mirroring",
+      "code": "CF426-D2-B",
+      "contestId": "426",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Restoring Painting",
+      "code": "CF675-D2-B",
+      "contestId": "675",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "name": "Prime Permutation",
+      "code": "CF124-D2-C",
+      "contestId": "124",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "greedy",
+        "number theory",
+        "sortings",
+        "strings"
+      ]
+    },
+    {
+      "name": "Hometask",
+      "code": "CF155-D2-C",
+      "contestId": "155",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Terse princess",
+      "code": "CF148-D2-C",
+      "contestId": "148",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Hacking Cypher",
+      "code": "CF490-D2-C",
+      "contestId": "490",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math",
+        "number theory",
+        "strings"
+      ]
+    },
+    {
+      "name": "Dreamoon and Sums",
+      "code": "CF476-D2-C",
+      "contestId": "476",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Try and Catch",
+      "code": "CF195-D2-C",
+      "contestId": "195",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "expression parsing",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Primes or Palindromes?",
+      "code": "CF569-D2-C",
+      "contestId": "569",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "View Angle",
+      "code": "CF257-D2-C",
+      "contestId": "257",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "Little Pony and Sort by Shift",
+      "code": "CF454-D2-B",
+      "contestId": "454",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Special Olympics",
+      "code": "CF199-D2-B",
+      "contestId": "199",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "name": "k-Tree",
+      "code": "CF431-D2-C",
+      "contestId": "431",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "name": "Caesar's Legions",
+      "code": "CF118-D2-D",
+      "contestId": "118",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "No to Palindromes!",
+      "code": "CF465-D2-C",
+      "contestId": "465",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Triangle",
+      "code": "CF408-D2-C",
+      "contestId": "408",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "name": "To Add or Not to Add",
+      "code": "CF231-D2-C",
+      "contestId": "231",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Number of Ways",
+      "code": "CF466-D2-C",
+      "contestId": "466",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dp",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Queue",
+      "code": "CF141-D2-C",
+      "contestId": "141",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Magical Boxes",
+      "code": "CF270-D2-C",
+      "contestId": "270",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Find Pair",
+      "code": "CF160-D2-C",
+      "contestId": "160",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Multitasking",
+      "code": "CF384-D2-B",
+      "contestId": "384",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Non-square Equation",
+      "code": "CF233-D2-B",
+      "contestId": "233",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "Mafia",
+      "code": "CF349-D2-C",
+      "contestId": "349",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Sereja and Prefixes",
+      "code": "CF381-D2-C",
+      "contestId": "381",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "About Bacteria",
+      "code": "CF199-D2-C",
+      "contestId": "199",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "DNA Alignment",
+      "code": "CF520-D2-C",
+      "contestId": "520",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "name": "Geometric Progression",
+      "code": "CF567-D2-C",
+      "contestId": "567",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "name": "Watering Flowers",
+      "code": "CF617-D2-C",
+      "contestId": "617",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Quiz",
+      "code": "CF337-D2-C",
+      "contestId": "337",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math",
+        "matrices",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Secret Combination",
+      "code": "CF496-D2-B",
+      "contestId": "496",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "MUH and Important Things",
+      "code": "CF471-D2-B",
+      "contestId": "471",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Lucky Mask",
+      "code": "CF146-D2-B",
+      "contestId": "146",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Shaass and Lights",
+      "code": "CF294-D2-C",
+      "contestId": "294",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Journey",
+      "code": "CF721-D2-C",
+      "contestId": "721",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Captain Marmot",
+      "code": "CF474-D2-C",
+      "contestId": "474",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "geometry"
+      ]
+    },
+    {
+      "name": "The Big Race",
+      "code": "CF592-D2-C",
+      "contestId": "592",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Molly's Chemicals",
+      "code": "CF776-D2-C",
+      "contestId": "776",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Anatoly and Cockroaches",
+      "code": "CF719-D2-B",
+      "contestId": "719",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Opposites Attract",
+      "code": "CF131-D2-B",
+      "contestId": "131",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Checkposts",
+      "code": "CF427-D2-C",
+      "contestId": "427",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Literature Lesson",
+      "code": "CF139-D2-C",
+      "contestId": "139",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Arpa's loud Owf and Mehrdad's evil plan",
+      "code": "CF742-D2-C",
+      "contestId": "742",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "math"
+      ]
+    },
+    {
+      "name": "Parity Game",
+      "code": "CF298-D2-C",
+      "contestId": "298",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Beauty Pageant",
+      "code": "CF246-D2-C",
+      "contestId": "246",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Heroes",
+      "code": "CF80-D2-C",
+      "contestId": "80",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Dynasty Puzzles",
+      "code": "CF192-D2-C",
+      "contestId": "192",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Buns",
+      "code": "CF106-D2-C",
+      "contestId": "106",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Counting Kangaroos is Fun",
+      "code": "CF373-D2-C",
+      "contestId": "373",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Corporation Mail",
+      "code": "CF56-D2-C",
+      "contestId": "56",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "expression parsing",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Matrix",
+      "code": "CF365-D2-C",
+      "contestId": "365",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "combinatorics",
+        "math",
+        "matrices"
+      ]
+    },
+    {
+      "name": "Little Elephant and Interval",
+      "code": "CF205-D2-C",
+      "contestId": "205",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "combinatorics",
+        "dp",
+        "math"
+      ]
+    },
+    {
+      "name": "Sereja and Contest",
+      "code": "CF315-D2-C",
+      "contestId": "315",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Vasya and Robot",
+      "code": "CF355-D2-C",
+      "contestId": "355",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp"
+      ]
+    },
+    {
+      "name": "Hockey",
+      "code": "CF96-D2-C",
+      "contestId": "96",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Petya and File System",
+      "code": "CF66-D2-C",
+      "contestId": "66",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Kyoya and Colored Balls",
+      "code": "CF554-D2-C",
+      "contestId": "554",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ]
+    },
+    {
+      "name": "George and Job",
+      "code": "CF467-D2-C",
+      "contestId": "467",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Harmony Analysis",
+      "code": "CF610-D2-C",
+      "contestId": "610",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    {
+      "name": "Anton and Making Potions",
+      "code": "CF734-D2-C",
+      "contestId": "734",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Table Decorations",
+      "code": "CF478-D2-C",
+      "contestId": "478",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Recycling Bottles",
+      "code": "CF672-D2-C",
+      "contestId": "672",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "geometry",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Message",
+      "code": "CF157-D2-C",
+      "contestId": "157",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp",
+        "strings"
+      ]
+    },
+    {
+      "name": "Wilbur and Points",
+      "code": "CF596-D2-C",
+      "contestId": "596",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Cows and Sequence",
+      "code": "CF284-D2-C",
+      "contestId": "284",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "name": "Ladder",
+      "code": "CF279-D2-C",
+      "contestId": "279",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Not Wool Sequences",
+      "code": "CF239-D2-C",
+      "contestId": "239",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "name": "Anagram",
+      "code": "CF254-D2-C",
+      "contestId": "254",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "name": "DZY Loves Sequences",
+      "code": "CF447-D2-C",
+      "contestId": "447",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "DZY Loves Physics",
+      "code": "CF445-D2-C",
+      "contestId": "445",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Misha and Forest",
+      "code": "CF501-D2-C",
+      "contestId": "501",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "data structures",
+        "greedy",
+        "sortings",
+        "trees"
+      ]
+    },
+    {
+      "name": "Jzzhu and Chocolate",
+      "code": "CF450-D2-C",
+      "contestId": "450",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cinema",
+      "code": "CF670-D2-C",
+      "contestId": "670",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Report",
+      "code": "CF631-D2-C",
+      "contestId": "631",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Bear and Prime Numbers",
+      "code": "CF385-D2-C",
+      "contestId": "385",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "dp",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Robbery",
+      "code": "CF90-D2-C",
+      "contestId": "90",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Vasya and Basketball",
+      "code": "CF493-D2-C",
+      "contestId": "493",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Vanya and Scales",
+      "code": "CF552-D2-C",
+      "contestId": "552",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp",
+        "greedy",
+        "math",
+        "meet-in-the-middle",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Pashmak and Buses",
+      "code": "CF459-D2-C",
+      "contestId": "459",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "name": "Fancy Number",
+      "code": "CF118-D2-C",
+      "contestId": "118",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "greedy",
+        "sortings",
+        "strings"
+      ]
+    }
+  ],
+  "D1": [
+    {
+      "name": "Dividing Island",
+      "code": "CF63-D2-D",
+      "contestId": "63",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms"
+      ]
+    },
+    {
+      "name": "Flowers",
+      "code": "CF474-D2-D",
+      "contestId": "474",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Dima and Bacteria",
+      "code": "CF400-D2-D",
+      "contestId": "400",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dsu",
+        "graphs",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Tourist Problem",
+      "code": "CF340-D2-C",
+      "contestId": "340",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Lorenzo Von Matterhorn",
+      "code": "CF697-D2-C",
+      "contestId": "697",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "name": "Restore Graph",
+      "code": "CF404-D2-C",
+      "contestId": "404",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "sortings"
+      ]
+    },
+    {
+      "name": "R2D2 and Droid Army",
+      "code": "CF514-D2-D",
+      "contestId": "514",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Present",
+      "code": "CF460-D2-C",
+      "contestId": "460",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Quantity of Strings",
+      "code": "CF151-D2-D",
+      "contestId": "151",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "dsu",
+        "graphs",
+        "math"
+      ]
+    },
+    {
+      "name": "Eternal Victory",
+      "code": "CF61-D2-D",
+      "contestId": "61",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "name": "Array Division",
+      "code": "CF808-D2-D",
+      "contestId": "808",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Hiring Staff",
+      "code": "CF216-D2-C",
+      "contestId": "216",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "name": "Tavas and Karafs",
+      "code": "CF535-D2-C",
+      "contestId": "535",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Permutations",
+      "code": "CF189-D2-C",
+      "contestId": "189",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Spider's Web",
+      "code": "CF216-D2-D",
+      "contestId": "216",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Chips",
+      "code": "CF334-D2-D",
+      "contestId": "334",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Vasya and String",
+      "code": "CF676-D2-C",
+      "contestId": "676",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "dp",
+        "strings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Mahmoud and a Dictionary",
+      "code": "CF766-D2-D",
+      "contestId": "766",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dp",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "name": "An overnight dance in discotheque",
+      "code": "CF814-D2-D",
+      "contestId": "814",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "geometry",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "name": "Polyline",
+      "code": "CF617-D2-D",
+      "contestId": "617",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Queue",
+      "code": "CF92-D2-D",
+      "contestId": "92",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "name": "Plant",
+      "code": "CF186-D2-C",
+      "contestId": "186",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "math",
+        "matrices",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Reberland Linguistics",
+      "code": "CF667-D2-C",
+      "contestId": "667",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "strings"
+      ]
+    },
+    {
+      "name": "Lucky Permutation",
+      "code": "CF287-D2-C",
+      "contestId": "287",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Andrey and Problem",
+      "code": "CF443-D2-D",
+      "contestId": "443",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "math",
+        "probabilities",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Three Logos",
+      "code": "CF581-D2-D",
+      "contestId": "581",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "constructive algorithms",
+        "geometry",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Good Sequences",
+      "code": "CF265-D2-D",
+      "contestId": "265",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Party",
+      "code": "CF116-D2-C",
+      "contestId": "116",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "name": "Cupboard and Balloons",
+      "code": "CF342-D2-C",
+      "contestId": "342",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "name": "Cycles",
+      "code": "CF233-D2-C",
+      "contestId": "233",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "graphs",
+        "matrices"
+      ]
+    },
+    {
+      "name": "Kefa and Dishes",
+      "code": "CF580-D2-D",
+      "contestId": "580",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "dp"
+      ]
+    },
+    {
+      "name": "Directed Roads",
+      "code": "CF711-D2-D",
+      "contestId": "711",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "dfs and similar",
+        "graphs",
+        "math"
+      ]
+    },
+    {
+      "name": "Block Tower",
+      "code": "CF327-D2-D",
+      "contestId": "327",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs"
+      ]
+    },
+    {
+      "name": "A and B and Interesting Substrings",
+      "code": "CF519-D2-D",
+      "contestId": "519",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "As Fast As Possible",
+      "code": "CF701-D2-D",
+      "contestId": "701",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "math"
+      ]
+    },
+    {
+      "name": "Chloe and pleasant prizes",
+      "code": "CF743-D2-D",
+      "contestId": "743",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "name": "Roads in Berland",
+      "code": "CF25-D2-C",
+      "contestId": "25",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Photographer",
+      "code": "CF203-D2-C",
+      "contestId": "203",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "LCM Challenge",
+      "code": "CF236-D2-C",
+      "contestId": "236",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Vasiliy's Multiset",
+      "code": "CF706-D2-D",
+      "contestId": "706",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "data structures",
+        "trees"
+      ]
+    },
+    {
+      "name": "Safe",
+      "code": "CF47-D2-D",
+      "contestId": "47",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Volleyball",
+      "code": "CF96-D2-D",
+      "contestId": "96",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Lazy Student",
+      "code": "CF606-D2-D",
+      "contestId": "606",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs"
+      ]
+    },
+    {
+      "name": "Multiplication Table",
+      "code": "CF448-D2-D",
+      "contestId": "448",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force"
+      ]
+    },
+    {
+      "name": "Divisible by Seven",
+      "code": "CF376-D2-C",
+      "contestId": "376",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Devu and Partitioning of the Array",
+      "code": "CF439-D2-C",
+      "contestId": "439",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Arthur and Table",
+      "code": "CF557-D2-C",
+      "contestId": "557",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    }
+  ],
+  "D2": [
+    {
+      "name": "Prefixes and Suffixes",
+      "code": "CF432-D2-D",
+      "contestId": "432",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "string suffix structures",
+        "strings",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Tavas and Malekas",
+      "code": "CF535-D2-D",
+      "contestId": "535",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "hashing",
+        "string suffix structures",
+        "strings"
+      ]
+    },
+    {
+      "name": "Robin Hood",
+      "code": "CF672-D2-D",
+      "contestId": "672",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy"
+      ]
+    },
+    {
+      "name": "End of Exams",
+      "code": "CF94-D2-D",
+      "contestId": "94",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "name": "Equivalent Strings",
+      "code": "CF560-D2-D",
+      "contestId": "560",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "hashing",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "name": "Count Good Substrings",
+      "code": "CF451-D2-D",
+      "contestId": "451",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Mushroom Scientists",
+      "code": "CF186-D2-D",
+      "contestId": "186",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "number theory",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Analyzing Polyline",
+      "code": "CF195-D2-D",
+      "contestId": "195",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Bear and Prime 100",
+      "code": "CF680-D2-C",
+      "contestId": "680",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "interactive",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Team",
+      "code": "CF401-D2-C",
+      "contestId": "401",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Bag of mice",
+      "code": "CF148-D2-D",
+      "contestId": "148",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "games",
+        "math",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Playlist",
+      "code": "CF268-D2-E",
+      "contestId": "268",
+      "index": "E",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math",
+        "probabilities",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Little Girl and Maximum XOR",
+      "code": "CF276-D2-D",
+      "contestId": "276",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "greedy",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Two Strings",
+      "code": "CF224-D2-D",
+      "contestId": "224",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "strings"
+      ]
+    },
+    {
+      "name": "Big Maximum Sum",
+      "code": "CF75-D2-D",
+      "contestId": "75",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy",
+        "implementation",
+        "math",
+        "trees"
+      ]
+    },
+    {
+      "name": "Football Championship",
+      "code": "CF200-D2-C",
+      "contestId": "200",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Given Length and Sum of Digits...",
+      "code": "CF489-D2-C",
+      "contestId": "489",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Friends and Subsequences",
+      "code": "CF689-D2-D",
+      "contestId": "689",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures"
+      ]
+    },
+    {
+      "name": "Cow Program",
+      "code": "CF284-D2-D",
+      "contestId": "284",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dp"
+      ]
+    },
+    {
+      "name": "Random Task",
+      "code": "CF431-D2-D",
+      "contestId": "431",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "combinatorics",
+        "dp",
+        "math"
+      ]
+    },
+    {
+      "name": "Greg and Graph",
+      "code": "CF296-D2-D",
+      "contestId": "296",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Russian Roulette",
+      "code": "CF104-D2-D",
+      "contestId": "104",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Bicycle Race",
+      "code": "CF659-D2-D",
+      "contestId": "659",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Greenhouse Effect",
+      "code": "CF270-D2-D",
+      "contestId": "270",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Pocket Book",
+      "code": "CF152-D2-C",
+      "contestId": "152",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics"
+      ]
+    },
+    {
+      "name": "Levko and Array Recovery",
+      "code": "CF361-D2-C",
+      "contestId": "361",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Ice Cave",
+      "code": "CF540-D2-C",
+      "contestId": "540",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar"
+      ]
+    },
+    {
+      "name": "Bad Luck Island",
+      "code": "CF540-D2-D",
+      "contestId": "540",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Hit Ball",
+      "code": "CF203-D2-D",
+      "contestId": "203",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "geometry",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Sereja ans Anagrams",
+      "code": "CF368-D2-D",
+      "contestId": "368",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Choosing Capital for Treeland",
+      "code": "CF219-D2-D",
+      "contestId": "219",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "name": "Coloring Brackets",
+      "code": "CF149-D2-D",
+      "contestId": "149",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Cycle in Graph",
+      "code": "CF263-D2-D",
+      "contestId": "263",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs"
+      ]
+    },
+    {
+      "name": "Fixing Typos",
+      "code": "CF363-D2-C",
+      "contestId": "363",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Cutting Figure",
+      "code": "CF194-D2-C",
+      "contestId": "194",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "matrices",
+        "strings"
+      ]
+    },
+    {
+      "name": "Escape from Stones",
+      "code": "CF265-D2-C",
+      "contestId": "265",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    }
+  ],
+  "D3": [
+    {
+      "name": "Theseus and labyrinth",
+      "code": "CF676-D2-D",
+      "contestId": "676",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "implementation",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Cunning Gena",
+      "code": "CF418-D1-B",
+      "contestId": "418",
+      "index": "B",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Gifts by the List",
+      "code": "CF681-D2-D",
+      "contestId": "681",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "name": "DZY Loves Modification",
+      "code": "CF447-D2-D",
+      "contestId": "447",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Mike and Feet",
+      "code": "CF548-D2-D",
+      "contestId": "548",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "name": "Special Grid",
+      "code": "CF435-D2-D",
+      "contestId": "435",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Roman and Numbers",
+      "code": "CF401-D2-D",
+      "contestId": "401",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "combinatorics",
+        "dp",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Persistent Bookcase",
+      "code": "CF707-D2-D",
+      "contestId": "707",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "dfs and similar",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Regular Bridge",
+      "code": "CF550-D2-D",
+      "contestId": "550",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "graphs",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Almost Arithmetical Progression",
+      "code": "CF255-D2-C",
+      "contestId": "255",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "dp"
+      ]
+    },
+    {
+      "name": "Title",
+      "code": "CF59-D2-C",
+      "contestId": "59",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "expression parsing"
+      ]
+    },
+    {
+      "name": "Treasure",
+      "code": "CF495-D2-C",
+      "contestId": "495",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Red-Green Towers",
+      "code": "CF478-D2-D",
+      "contestId": "478",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Renting Bikes",
+      "code": "CF363-D2-D",
+      "contestId": "363",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Lucky Number 2",
+      "code": "CF146-D2-D",
+      "contestId": "146",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "implementation"
+      ]
+    },
+    {
+      "name": "Tennis Game",
+      "code": "CF496-D2-D",
+      "contestId": "496",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search"
+      ]
+    },
+    {
+      "name": "Bubble Sort Graph",
+      "code": "CF340-D2-D",
+      "contestId": "340",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "name": "Upgrading Array",
+      "code": "CF402-D2-D",
+      "contestId": "402",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Game",
+      "code": "CF69-D2-C",
+      "contestId": "69",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation"
+      ]
+    },
+    {
+      "name": "Ciel and Robot",
+      "code": "CF322-D2-C",
+      "contestId": "322",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Plus and Square Root",
+      "code": "CF716-D2-C",
+      "contestId": "716",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "The Child and Zoo",
+      "code": "CF437-D2-D",
+      "contestId": "437",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dsu",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Image Preview",
+      "code": "CF651-D2-D",
+      "contestId": "651",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dp",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Maximum Xor Secondary",
+      "code": "CF281-D2-D",
+      "contestId": "281",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "two pointers"
+      ]
+    },
+    {
+      "name": "Ilya and Roads",
+      "code": "CF313-D2-D",
+      "contestId": "313",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Mr. Bender and Square",
+      "code": "CF255-D2-D",
+      "contestId": "255",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "name": "Fish Weight",
+      "code": "CF298-D2-D",
+      "contestId": "298",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "name": "T-decomposition",
+      "code": "CF237-D2-D",
+      "contestId": "237",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "name": "Wizards and Huge Prize",
+      "code": "CF168-D2-D",
+      "contestId": "168",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "math",
+        "probabilities"
+      ]
+    },
+    {
+      "name": "Dima and Salad",
+      "code": "CF366-D2-C",
+      "contestId": "366",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "name": "Random Task",
+      "code": "CF431-D2-D",
+      "contestId": "431",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "combinatorics",
+        "dp",
+        "math"
+      ]
+    },
+    {
+      "name": "Pair of Numbers",
+      "code": "CF359-D2-D",
+      "contestId": "359",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "math",
+        "two pointers"
+      ]
+    },
+    {
+      "name": "AlgoRace",
+      "code": "CF189-D2-D",
+      "contestId": "189",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dp",
+        "shortest paths"
+      ]
+    },
+    {
+      "name": "Moodular Arithmetic",
+      "code": "CF604-D2-D",
+      "contestId": "604",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "dsu",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "name": "Lucky Transformation",
+      "code": "CF122-D2-D",
+      "contestId": "122",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force"
+      ]
+    },
+    {
+      "name": "Boring Partition",
+      "code": "CF239-D2-D",
+      "contestId": "239",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "name": "Spongebob and Squares",
+      "code": "CF599-D2-D",
+      "contestId": "599",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "name": "How many trees?",
+      "code": "CF9-D2-D",
+      "contestId": "9",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "combinatorics",
+        "divide and conquer",
+        "dp"
+      ]
+    },
+    {
+      "name": "Cthulhu",
+      "code": "CF104-D2-C",
+      "contestId": "104",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dsu",
+        "trees"
+      ]
+    },
+    {
+      "name": "Anya and Ghosts",
+      "code": "CF508-D2-C",
+      "contestId": "508",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Square Subsets",
+      "code": "CF448-D2-C",
+      "contestId": "448",
+      "index": "C",
+      "category": "",
+      "level": null,
+      "tags": [
+        "divide and conquer",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Volatile Kite",
+      "code": "CF801-D2-D",
+      "contestId": "801",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "brute force",
+        "geometry",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Messenger",
+      "code": "CF631-D2-D",
+      "contestId": "631",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "data structures",
+        "hashing",
+        "implementation",
+        "string suffix structures",
+        "strings"
+      ]
+    },
+    {
+      "name": "Infinite Maze",
+      "code": "CF197-D2-D",
+      "contestId": "197",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "graphs",
+        "hashing"
+      ]
+    },
+    {
+      "name": "Jeff and Furik",
+      "code": "CF352-D2-D",
+      "contestId": "352",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "math"
+      ]
+    },
+    {
+      "name": "Sagheer and Kindergarten",
+      "code": "CF812-D2-D",
+      "contestId": "812",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "name": "Dispute",
+      "code": "CF242-D2-D",
+      "contestId": "242",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "dfs and similar",
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "name": "Remainders Game",
+      "code": "CF688-D2-D",
+      "contestId": "688",
+      "index": "D",
+      "category": "",
+      "level": null,
+      "tags": [
+        "chinese remainder theorem",
+        "math",
+        "number theory"
+      ]
+    }
+  ]
+}

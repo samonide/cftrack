@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - CPTracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 4L28 12V20L16 28L4 20V12L16 4Z" stroke="currentColor" stroke-width="2"
+                            fill="none" />
+                        <path d="M16 12L22 16L16 20L10 16L16 12Z" fill="currentColor" />
+                    </svg>
+                </div>
+                <h1>CPTracker</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="analytics.html" class="nav-link">Analytics</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5" />
+                        <path
+                            d="M10 2V4M10 16V18M18 10H16M4 10H2M15.657 4.343L14.243 5.757M5.757 14.243L4.343 15.657M15.657 15.657L14.243 14.243M5.757 5.757L4.343 4.343"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path
+                            d="M17 10.5C16.9 15.2 13.2 19 8.5 19C4.4 19 1 15.6 1 11.5C1 6.8 4.8 3.1 9.5 3C9.2 3.6 9 4.3 9 5C9 7.8 11.2 10 14 10C14.7 10 15.4 9.8 16 9.5C16.6 10 17 10.5 17 10.5Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <div class="about-content">
+            <section class="about-hero">
+                <h2>About CPTracker</h2>
+                <p class="subtitle">A Competitive Programming Training Tracker</p>
+            </section>
+
+            <section class="about-section">
+                <h3>📚 About This Project</h3>
+                <p>
+                    CPTracker is a web-based training tracker designed to help competitive programmers
+                    systematically improve their problem-solving skills. It provides an intuitive interface
+                    to track progress through carefully curated problem sets, organized by difficulty levels.
+                </p>
+            </section>
+
+            <section class="about-section highlight">
+                <h3>👨‍🏫 Credits</h3>
+                <div class="credit-card">
+                    <h4>Dr. Mostafa Saad Ibrahim</h4>
+                    <p>
+                        This tracker is built upon the comprehensive training sheet created by
+                        <strong>Dr. Mostafa Saad Ibrahim</strong>, a renowned competitive programming coach
+                        and educator. His methodical approach to problem selection and difficulty progression
+                        has helped thousands of students improve their competitive programming skills.
+                    </p>
+                    <p>
+                        The original training sheet contains carefully selected Codeforces problems,
+                        organized into multiple difficulty levels (A, B, C1, C2, D1, D2, D3), providing
+                        a structured learning path for programmers at all levels.
+                    </p>
+                    <div class="links">
+                        <a href="https://docs.google.com/spreadsheets/d/1iJZWP2nS_OB3kCTjq8L6TrJJ4o-5lhxDOyTaocSYc-k/edit?gid=84654839#gid=84654839"
+                            target="_blank" rel="noopener noreferrer" class="btn-link">
+                            📊 View Original Training Sheet
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h3>✨ Features</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">📊</div>
+                        <h4>Problem Tracking</h4>
+                        <p>Track your progress through 657 carefully selected Codeforces problems</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Difficulty Levels</h4>
+                        <p>7 progressive difficulty levels from A to D3</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔍</div>
+                        <h4>Smart Filtering</h4>
+                        <p>Filter by solved/unsolved status and search problems</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🏷️</div>
+                        <h4>Problem Tags</h4>
+                        <p>View problem categories and topics fetched from Codeforces API</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📈</div>
+                        <h4>Analytics Dashboard</h4>
+                        <p>Visualize your solving patterns, language preferences, and progress</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🌙</div>
+                        <h4>Dark Mode</h4>
+                        <p>Eye-friendly dark theme with persistent preference</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="about-section">
+                <h3>📊 Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">657</div>
+                        <div class="stat-label">Total Problems</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">7</div>
+                        <div class="stat-label">Difficulty Levels</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">Analytics Charts</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h3>🙏 Acknowledgments</h3>
+                <p>
+                    Special thanks to <strong>Dr. Mostafa Saad Ibrahim</strong> for creating and maintaining
+                    the original training sheet that serves as the foundation for this tracker. His dedication
+                    to teaching competitive programming and helping students worldwide is truly inspiring.
+                </p>
+                <p>
+                    Thanks to <strong>Codeforces</strong> for providing the API that powers the real-time
+                    problem tracking and analytics features.
+                </p>
+            </section>
+        </div>
+    </main>
+
+    <script src="theme.js"></script>
+</body>
+
+</html>

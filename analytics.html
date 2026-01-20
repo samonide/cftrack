@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - CPTracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 4L28 12V20L16 28L4 20V12L16 4Z" stroke="currentColor" stroke-width="2"
+                            fill="none" />
+                        <path d="M16 12L22 16L16 20L10 16L16 12Z" fill="currentColor" />
+                    </svg>
+                </div>
+                <h1>CPTracker</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="analytics.html" class="nav-link active">Analytics</a>
+                <a href="about.html" class="nav-link">About</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5" />
+                        <path
+                            d="M10 2V4M10 16V18M18 10H16M4 10H2M15.657 4.343L14.243 5.757M5.757 14.243L4.343 15.657M15.657 15.657L14.243 14.243M5.757 5.757L4.343 4.343"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path
+                            d="M17 10.5C16.9 15.2 13.2 19 8.5 19C4.4 19 1 15.6 1 11.5C1 6.8 4.8 3.1 9.5 3C9.2 3.6 9 4.3 9 5C9 7.8 11.2 10 14 10C14.7 10 15.4 9.8 16 9.5C16.6 10 17 10.5 17 10.5Z"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- User Profile Section -->
+        <section class="profile-section">
+            <div class="profile-card">
+                <div class="profile-search">
+                    <input type="text" id="cfHandle" placeholder="Enter your Codeforces handle..." class="handle-input">
+                    <button id="loadAnalytics" class="btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M2 10H18M2 5H18M2 15H18" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                        Load Analytics
+                    </button>
+                </div>
+                <div id="profileInfo" class="profile-info hidden">
+                    <div class="user-avatar">
+                        <img id="userAvatar" class="avatar-img" src="" alt="User Avatar" />
+                    </div>
+                    <div class="user-details">
+                        <h2 id="userName" class="user-name">-</h2>
+                        <p id="userRank" class="user-rank">-</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-label">Rating</span>
+                            <span id="userRating" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Max Rating</span>
+                            <span id="maxRating" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Solved</span>
+                            <span id="totalSolved" class="stat-value">0</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Contests</span>
+                            <span id="contestCount" class="stat-value">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analytics Grid -->
+        <div id="analyticsContent" class="analytics-grid hidden">
+            <!-- Problems by Rating Chart -->
+            <div class="analytics-card">
+                <h3 class="card-title">Problems by Rating</h3>
+                <div class="chart-container">
+                    <canvas id="ratingChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Problems by Tags Chart -->
+            <div class="analytics-card">
+                <h3 class="card-title">Problems by Tags</h3>
+                <div class="chart-container">
+                    <canvas id="tagsChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Verdict Distribution Chart -->
+            <div class="analytics-card">
+                <h3 class="card-title">Verdict Distribution</h3>
+                <div class="chart-container">
+                    <canvas id="verdictChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Language Usage Chart -->
+            <div class="analytics-card">
+                <h3 class="card-title">Language Usage</h3>
+                <div class="chart-container">
+                    <canvas id="languageChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Activity Heatmap -->
+            <div class="analytics-card wide">
+                <h3 class="card-title">Submission Activity (Last 90 Days)</h3>
+                <div class="chart-container">
+                    <canvas id="activityChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="analytics-card wide">
+                <h3 class="card-title">Recent Submissions</h3>
+                <div id="recentActivity" class="activity-list">
+                    <!-- Will be populated dynamically -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loadingSpinner" class="loading-spinner hidden">
+            <div class="spinner"></div>
+            <p>Loading analytics...</p>
+        </div>
+    </main>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="theme.js"></script>
+    <script src="analytics.js"></script>
+</body>
+
+</html>
